@@ -58,4 +58,4 @@ stages:
       - task: ShellScript@2
         inputs:
           scriptPath: 'scripts/updateK8SManifests.sh'
-          args: 'vote $(imageRepository) $(tag)'
+          args: 'result $(imageRepository) $(tag)'
