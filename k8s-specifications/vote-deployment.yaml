@@ -15,7 +15,7 @@ spec:
         app: vote
     spec:
       containers:
-      - image: azuredemoap.azurecr.io/cicddemo:44
+      - image: azuredemoap.azurecr.io/cicddemo:45
         name: vote
         ports:
         - containerPort: 80
